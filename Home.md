@@ -1,1 +1,1 @@
-Welcome to the World-of-Daes wiki! [Home]
+Welcome to the World-of-Daes wiki! [Home](Home)
