@@ -1,1 +1,1 @@
-Welcome to the World-of-Daes wiki! [There]()
+Welcome to the World-of-Daes wiki! [There](There)
